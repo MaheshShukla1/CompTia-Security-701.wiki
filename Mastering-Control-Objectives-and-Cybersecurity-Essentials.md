@@ -1,4 +1,3 @@
-
 # Cybersecurity Basics
 ### Vulnerability Definition:
 * #### A vulnerability represents a weakness within a system, application, or network that could be exploited by a threat actor to gain unauthorized access or cause harm.
