@@ -1,4 +1,3 @@
-
 # Technical Controls
 
 Technical control mechanisms are implemented using hardware, software, and/or firmware components. These controls can be native to the system or supplemental to existing controls. They are designed to protect the integrity, confidentiality, and availability of information systems.
