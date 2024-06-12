@@ -55,11 +55,9 @@ Preventative controls stop a threat agent from being successful in their malicio
 - **Access Controls:** Mechanisms such as user authentication and authorization prevent unauthorized individuals from accessing sensitive information or systems.
 - **Encryption:** Encrypting data ensures that even if it is intercepted, it cannot be read without the proper decryption key.
 
-
 # Diagram
 
-![[controls_cross_over.png]]
-
+![controls_cross_over](https://github.com/MaheshShukla1/CompTia-Security-701/assets/95337825/f40b7aaa-90cb-43a6-95f1-8ee761c89b16)
 
 # Detective Controls
 
@@ -79,8 +77,7 @@ Corrective controls minimize the impact of a threat agent or modify or fix a sit
 - **Backup and Restore Procedures:** Regular backups ensure that data can be recovered in case of a loss or corruption. Restore procedures help return systems to their normal state.
 - **Patch Management:** Applying patches to fix known vulnerabilities in software reduces the risk of exploitation.
 
-
-![[compensating_controls.png]]
+![compensating_controls](https://github.com/MaheshShukla1/CompTia-Security-701/assets/95337825/4b832d8d-4634-41a2-934b-0565f6550806)
 
 # Compensating Controls
 
@@ -92,8 +89,9 @@ Compensating controls are implemented in lieu of a recommended control that prov
 - **Additional Monitoring:** If a primary control is not effective, additional monitoring might be implemented to detect and respond to potential threats.
 
 
-![[directive_controls.png]]
 # Directive Controls
+
+![directive_controls](https://github.com/MaheshShukla1/CompTia-Security-701/assets/95337825/1b014c37-0f15-4e2f-96cd-c819e84b04f1)
 
 Directive controls are proactive actions taken to cause or encourage a desirable event or outcome to occur. They are broad in nature and often used to increase the effectiveness of other controls.
 
@@ -103,8 +101,10 @@ Directive controls are proactive actions taken to cause or encourage a desirable
 - **Policies and Guidance Statements:** Security policies, procedures, and guidance documents help ensure that everyone in the organization understands their roles and responsibilities related to security.
 
 
-![[security_in_action_2.png]]
+
 # Security in Action
+
+![security_in_action](https://github.com/MaheshShukla1/CompTia-Security-701/assets/95337825/e91eab9d-2fa1-4fd9-917d-1c77a855b17f)
 
 To illustrate how these controls work together in practice, consider the following scenarios:
 
